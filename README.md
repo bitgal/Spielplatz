@@ -170,7 +170,7 @@ Focus areas include product engineering, data, ML, and developer tooling.
 
   <!-- ================= PROJECT ================= -->
   <div class="card" data-tags="ml data">
-    <h3>ML Pipeline & Evaluation Framework</h3>
+    <h3>mukiz (working title)</h3>
 
     <div class="gallery">
       <img src="assets/project2-1.png" alt="">
@@ -179,16 +179,13 @@ Focus areas include product engineering, data, ML, and developer tooling.
     </div>
 
     <div class="description">
-      End-to-end machine learning workflow including feature engineering,
-      training, evaluation, and monitoring.
+      A fitness app that focuses on muscle visualization for focused creation of training plans.
     </div>
 
     <div class="tools">
-      <span class="badge">Python</span>
-      <span class="badge">scikit-learn</span>
-      <span class="badge">Pandas</span>
+      <span class="badge">Ruby on Rails</span>
+      <span class="badge">Hotwire</span>
     </div>
 
     <div class="tags">
-      <span class="badge">ml</span>
-      <span class="badge">data
+      <span class="badge">ETL</span>
