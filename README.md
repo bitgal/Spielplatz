@@ -170,7 +170,7 @@ Focus areas include product engineering, data, ML, and developer tooling.
 
   <!-- ================= PROJECT ================= -->
   <div class="card" data-tags="ml data">
-    <h3>mukiz (working title)</h3>
+    <h3>mukiz</h3>
 
     <div class="gallery">
       <img src="assets/project2-1.png" alt="">
@@ -189,3 +189,27 @@ Focus areas include product engineering, data, ML, and developer tooling.
 
     <div class="tags">
       <span class="badge">ETL</span>
+
+
+  <!-- ================= PROJECT ================= -->
+  <div class="card" data-tags="ml data">
+    <h3>Models in the ring</h3>
+
+    <div class="gallery">
+      <img src="assets/project2-1.png" alt="">
+      <img src="assets/project2-2.png" alt="">
+      <img src="assets/project2-3.png" alt="">
+    </div>
+
+    <div class="description">
+      Side-by-side comparison of local Ollama models, as a prep for fine-tuning.
+    </div>
+
+    <div class="tools">
+      <span class="badge">Python</span>
+      <span class="badge">Streamlit</span>
+    </div>
+
+    <div class="tags">
+      <span class="badge">ML</span>
+      <span class="badge">Ollama</span>
