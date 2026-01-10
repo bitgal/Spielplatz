@@ -139,7 +139,7 @@ Focus areas include product engineering, data, ML, and developer tooling.
 
   <!-- ================= PROJECT ================= -->
   <div class="card" data-tags="frontend backend">
-    <h3>Project Title</h3>
+    <h3>Ral Window Simulator</h3>
 
     <div class="gallery">
       <img src="assets/project1-1.png" alt="">
@@ -148,19 +148,19 @@ Focus areas include product engineering, data, ML, and developer tooling.
     </div>
 
     <div class="description">
-      Short explanation of the problem, the solution, and the impact.
-      Keep this to 2–3 sentences.
+      Comparing results of OpenCV and different ML models in changing house exterior elements' colors using RAL color codes.
     </div>
 
     <div class="tools">
-      <span class="badge">React</span>
-      <span class="badge">TypeScript</span>
-      <span class="badge">Node.js</span>
+      <span class="badge">Streamlit</span>
+      <span class="badge">Python</span>
+      <span class="badge">OpenCV</span>
+      <span class="badge">AI</span>
     </div>
 
     <div class="tags">
-      <span class="badge">frontend</span>
-      <span class="badge">backend</span>
+      <span class="badge">AI</span>
+      <span class="badge">Python</span>
     </div>
 
     <div class="private-note">
